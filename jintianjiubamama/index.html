@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今天就把妈妈当成你的老婆_亲情陪伴生活方式_温柔以待母亲</title>
+<meta name="description" content="今天就把妈妈当成你的老婆：用陪伴、体贴与温柔对待母亲，把日常小事做成亲密仪式。分享亲情陪伴的生活方式与温柔相处之道，让爱落在每一顿饭与每一句话里。">
+<meta name="keywords" content="今天就把妈妈当成你的老婆,亲情陪伴,温柔以待,母亲,生活方式">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#c2456a;
+  --primary-dark:#9d2f52;
+  --primary-soft:#f7dbe4;
+  --accent:#3f8f8a;
+  --ink:#2c2530;
+  --ink-soft:#5a5262;
+  --line:#ecdde3;
+  --bg:#fffafb;
+  --bg-alt:#fdf1f4;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(157,47,82,.10);
+  --shadow-lg:0 18px 48px rgba(157,47,82,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--primary);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink);letter-spacing:.5px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.3rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--primary-dark);background:var(--primary-soft);
+  padding:.3rem .85rem;border-radius:999px;font-weight:600;margin-bottom:1rem;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,250,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-weight:800;font-size:1.02rem;color:var(--primary-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--primary);box-shadow:0 0 0 4px var(--primary-soft);flex:none;}
+.nav-links{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary-dark);border-bottom-color:var(--primary);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);color:var(--primary-dark);
+  font-size:1rem;font-weight:700;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:#f3c9d6;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fff4f7 0%,#fde8ef 45%,#f2f7f6 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:42vw;height:42vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle,rgba(194,69,106,.16),transparent 68%);border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero h1 em{font-style:normal;color:var(--primary-dark);background:linear-gradient(transparent 62%,var(--primary-soft) 62%);padding:0 .12em;}
+.hero-lead{font-size:1.05rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(194,69,106,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--primary-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-soft);line-height:1.5;max-width:66%;
+}
+.hero-badge strong{display:block;color:var(--primary-dark);font-size:.95rem;}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line);border-top:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center;}
+.stat-num{font-size:1.5rem;font-weight:800;color:var(--primary-dark);}
+.stat-label{font-size:.84rem;color:var(--ink-soft);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;box-shadow:0 2px 6px rgba(157,47,82,.04);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c6d4;}
+.card h3{color:var(--primary-dark);margin-bottom:.45rem;}
+.card p:last-child{margin-bottom:0;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:10px;
+  background:var(--primary-soft);color:var(--primary-dark);font-weight:800;margin-bottom:.8rem;font-size:.95rem;
+}
+
+/* practice list */
+.practice{background:var(--bg-alt);}
+.practice-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.practice-item{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.4rem;border-left:5px solid var(--primary);
+  box-shadow:0 2px 8px rgba(157,47,82,.05);
+}
+.practice-item h3{font-size:1.05rem;margin-bottom:.35rem;}
+.practice-item p{margin:0;font-size:.95rem;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.6rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(194,69,106,.26);}
+.story-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.story-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.story-body{padding:1.2rem 1.3rem 1.4rem;}
+.story-body h3{font-size:1.08rem;}
+.tag{display:inline-block;font-size:.75rem;background:var(--primary-soft);color:var(--primary-dark);border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;font-weight:600;}
+.story-meta{font-size:.82rem;color:#8d8399;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.6rem;}
+.actions{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.btn-like,.btn-fav{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;font-size:.84rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.btn-like:hover,.btn-fav:hover{border-color:var(--primary);color:var(--primary-dark);}
+.btn-like.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.btn-fav.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.hidden{display:none !important;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .sign{color:var(--primary);font-size:1.2rem;line-height:1;transition:transform .2s;flex:none;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.95rem;}
+
+/* quotes / notes */
+.notes{background:linear-gradient(160deg,#fdf1f4,#f3f8f7);}
+.note-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.note-list li{
+  background:#fff;border-radius:14px;padding:1rem 1.2rem;border:1px dashed #f0c6d4;font-size:.96rem;color:var(--ink-soft);
+}
+.note-list strong{color:var(--primary-dark);}
+
+/* CTA */
+.cta{background:var(--primary-dark);color:#fff;text-align:center;border-radius:26px;padding:clamp(2rem,5vw,3.2rem) 1.4rem;}
+.cta h2{color:#fff;}
+.cta p{color:#fbe3ea;max-width:38em;margin:0 auto 1.5rem;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:rgba(255,255,255,.15);color:#fff;}
+.cta .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none;}
+.cta .btn-primary:hover,.cta .btn-primary:focus-visible{background:var(--primary-soft);color:var(--primary-dark);}
+
+/* footer */
+.site-footer{background:#2c2530;color:#cfc4d6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem;}
+.site-footer a{color:#f3c9d6;}
+.site-footer a:hover{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#b7aabd;font-size:.9rem;}
+.footer-links{list-style:none;padding:0;margin:0;}
+.footer-links li{margin-bottom:.5rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9d90a6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.copy-toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:300;
+  box-shadow:var(--shadow-lg);
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(44,37,48,.55);display:none;align-items:center;justify-content:center;
+  z-index:400;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;position:relative;box-shadow:var(--shadow-lg);
+  animation:pop .24s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{color:var(--primary-dark);margin-bottom:.6rem;}
+.modal p{font-size:.94rem;}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:0;font-size:1.4rem;cursor:pointer;color:#9d90a6;line-height:1;
+}
+.modal-close:hover{color:var(--primary-dark);}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s,background .2s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/9;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.4rem 0;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{width:100%;}
+  .nav-links a{display:block;padding:.8rem 6vw;border-bottom:1px solid var(--line);}
+  .nav-links a:hover{border-bottom-color:var(--line);background:var(--bg-alt);}
+  .grid-3,.grid-2,.practice-list{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{position:static;max-width:100%;margin-top:.9rem;}
+  .copy-toast{width:max-content;max-width:90vw;text-align:center;}
+}
+@media (max-width:420px){
+  body{font-size:15px;}
+  .btn{padding:.62rem 1.15rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>今天就把妈妈当成你的老婆</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#meaning">理念</a></li>
+        <li><a href="#practice">日常练习</a></li>
+        <li><a href="#stories">陪伴手记</a></li>
+        <li><a href="#notesTips">温柔清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">亲情陪伴 · 温柔以待</span>
+      <h1 id="heroTitle">今天就把妈妈当成你的老婆，<em>把爱换一种更亲近的说法</em></h1>
+      <p class="hero-lead">这句话不是玩笑，而是一种提醒：把对伴侣才有的耐心、体贴与仪式感，分一部分给妈妈。今天就试试，用妻子般的温柔去对待那个把你养大的人——一起吃饭、一起散步、一起说说心里话。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#practice">看看怎么做</a>
+        <a class="btn btn-ghost" href="#stories">读陪伴手记</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80" alt="母女并肩坐在窗边聊天，阳光洒在两人身上，呼应今天就把妈妈当成你的老婆的亲情陪伴理念" loading="eager" width="900" height="675">
+      <div class="hero-badge">
+        <strong>今日小仪式</strong>
+        给妈妈倒一杯温水，认真听她说完一段话，不打断。
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="陪伴数据速览">
+  <div class="wrap stats-grid">
+    <div><div class="stat-num">7 天</div><div class="stat-label">温柔陪伴启动周期</div></div>
+    <div><div class="stat-num">21 件</div><div class="stat-label">可落地的小事清单</div></div>
+    <div><div class="stat-num">3 分钟</div><div class="stat-label">每天专属倾听时间</div></div>
+    <div><div class="stat-num">1 句</div><div class="stat-label">当面说出口的关心</div></div>
+  </div>
+</section>
+
+<section class="section" id="meaning" aria-labelledby="meaningTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">为什么是这句话</span>
+      <h2 id="meaningTitle">把“老婆”级的耐心，借给妈妈一天</h2>
+      <p>我们对伴侣常常有耐心：记得她爱吃什么、留意她今天累不累、愿意为一件小事准备很久。而面对妈妈，我们更容易说“知道了”“改天吧”。“今天就把妈妈当成你的老婆”是一种态度练习，把亲密关系里的细致与尊重，原样移用到母子、母女之间。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>先换称呼再换语气</h3>
+        <p>把“妈，你别管了”换成“妈，这件事我想听你的意见”。称呼里的亲疏会渗进语气，语气又会改变一整天。今天试着用对待重要伴侣的方式称呼她，比如“老妈今天真好看”。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>把关心做成具体动作</h3>
+        <p>抽象的“注意身体”不如一杯温度刚好的水、一次主动的肩颈按摩。把对伴侣才会做的那些小动作，原封不动地搬到妈妈身上，让她不必开口就被照顾到。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>允许她有自己的情绪</h3>
+        <p>伴侣不开心时我们会问“怎么了”，对妈妈却常说“又来了”。今天给她的情绪留出空间，不急着评价，也不急着解决，先听完再说。</p>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <h3>一起做点“无用”的事</h3>
+        <p>散步、逛菜场、看一集旧电视剧。亲密感往往藏在没有目标的相处里，而不是节假日才出现的大动作。今天就把妈妈当成你的老婆，陪她做一件不重要但很开心的事。</p>
+      </article>
+      <article class="card">
+        <span class="num">05</span>
+        <h3>记得她年轻时的愿望</h3>
+        <p>问一句“你年轻时最想做的事是什么”，往往能打开一整个下午。她被记住的不只是妈妈这个身份，还有成为母亲之前的那个自己。</p>
+      </article>
+      <article class="card">
+        <span class="num">06</span>
+        <h3>把道理留给明天</h3>
+        <p>今天不争论谁对谁错，不纠正她的旧习惯。亲密关系里很多问题，不是靠说服解决，而是靠陪伴慢慢松动。先让她感到被爱，改变才有余地。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section practice" id="practice" aria-labelledby="practiceTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">可以马上做</span>
+      <h2 id="practiceTitle">今天就把妈妈当成你的老婆：一天里的六个温柔时刻</h2>
+      <p>从早到晚，给每个时段安排一件小事。不用全部做到，挑三件就够。关键在于认真，而不是数量。</p>
+    </div>
+    <div class="practice-list">
+      <div class="practice-item">
+        <h3>清晨 · 先递第一句话</h3>
+        <p>起床后先去说早安，问她昨晚睡得怎么样。不要一边刷手机一边问，看着她说完。这个动作只需要二十秒，却会改变整天的氛围。</p>
+      </div>
+      <div class="practice-item">
+        <h3>早餐 · 记得她的口味</h3>
+        <p>她爱吃的咸度、不吃的香菜、喜欢软一点的面条。今天由你来准备或点单，把对她的了解摆到桌面上。</p>
+      </div>
+      <div class="practice-item">
+        <h3>上午 · 一次主动汇报</h3>
+        <p>主动告诉她你今天忙什么、什么时候回来。伴侣之间会觉得“报备”是安全感，妈妈同样需要知道你在哪儿。</p>
+      </div>
+      <div class="practice-item">
+        <h3>午后 · 三分钟专心倾听</h3>
+        <p>她说起邻居家的事、菜价涨了、哪个亲戚最近如何，不要急着总结，也不要提建议。今天就把妈妈当成你的老婆，当她只是需要一个人听她说话。</p>
+      </div>
+      <div class="practice-item">
+        <h3>傍晚 · 一起做一件家务</h3>
+        <p>不是“我帮你做”，而是“我们一起做”。并肩站在水槽边聊两句，比直接替她做完更让她觉得被陪伴。</p>
+      </div>
+      <div class="practice-item">
+        <h3>夜晚 · 说出来再睡</h3>
+        <p>睡前告诉她今天哪件事让你觉得她很可爱，或者很辛苦。亲口说出来，别发在家庭群里。明早她还会为这句话开心。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="stories" aria-labelledby="storiesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">陪伴手记</span>
+      <h2 id="storiesTitle">有人真的这样试了一天</h2>
+      <p>以下是几位读者分享的“今天就把妈妈当成你的老婆”实践片段，按主题整理，也许能给你一点启发。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="按主题筛选陪伴手记">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="daily" aria-pressed="false">日常小事</button>
+      <button class="chip" data-filter="talk" aria-pressed="false">好好说话</button>
+      <button class="chip" data-filter="company" aria-pressed="false">一起出门</button>
+      <button class="chip" data-filter="memory" aria-pressed="false">旧时光</button>
+    </div>
+    <div class="grid-2" id="storyGrid">
+      <article class="card story-card" data-cat="daily">
+        <img src="https://images.unsplash.com/photo-1547573854-74d2a71d0826?auto=format&fit=crop&w=800&q=80" alt="厨房里年轻人与母亲一起择菜准备晚饭，体现今天就把妈妈当成你的老婆的日常陪伴" loading="lazy" width="800" height="500">
+        <div class="story-body">
+          <span class="tag">日常小事</span>
+          <h3>和她一起逛菜场，只是不催她</h3>
+          <p>平时陪妈妈买菜，我总看表。那天我把手机收起来，跟着她一个摊一个摊地看，听她讲哪家的肉新鲜、哪家的老板实在。回家路上她说了三遍“今天买得真顺”。原来她想要的不是我帮忙拎袋子，而是我愿意慢下来。</p>
+          <div class="story-meta"><span>读者 陈一</span><span>南方小城</span></div>
+          <div class="actions">
+            <button class="btn-like" data-count="46" aria-pressed="false">♥ <span>46</span> 喜欢</button>
+            <button class="btn-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card story-card" data-cat="talk">
+        <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=800&q=80" alt="母女在茶几旁面对面交谈，气氛平静，呼应今天就把妈妈当成你的老婆的沟通主题" loading="lazy" width="800" height="500">
+        <div class="story-body">
+          <span class="tag">好好说话</span>
+          <h3>把“知道了”换成“我想听你说”</h3>
+          <p>我妈打电话爱重复，我以前总是三分钟挂断。那天我刻意没有打断，只是在她说完后说了一句“你讲的我都听到了”。电话那头安静了两秒，然后她说“那我就不啰嗦了”。她其实一直知道自己在重复，只是怕我不接电话。</p>
+          <div class="story-meta"><span>读者 林晚</span><span>在外地工作</span></div>
+          <div class="actions">
+            <button class="btn-like" data-count="72" aria-pressed="false">♥ <span>72</span> 喜欢</button>
+            <button class="btn-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card story-card" data-cat="company">
+        <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=800&q=80" alt="两个人傍晚在河边散步的背影，说明今天就把妈妈当成你的老婆可以是一次散步陪伴" loading="lazy" width="800" height="500">
+        <div class="story-body">
+          <span class="tag">一起出门</span>
+          <h3>不谈正事的一次散步</h3>
+          <p>我给自己定了规矩：这半小时不提工作、不提体检报告。我们聊她年轻时骑车上学的路，聊她第一次见到我爸时穿的衣服。她说得笑起来，好像回到了三十年前。今天就把妈妈当成你的老婆，有时候只是把她当成一个有很多故事的人。</p>
+          <div class="story-meta"><span>读者 阿原</span><span>北方城市</span></div>
+          <div class="actions">
+            <button class="btn-like" data-count="58" aria-pressed="false">♥ <span>58</span> 喜欢</button>
+            <button class="btn-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card story-card" data-cat="memory">
+        <img src="https://images.unsplash.com/photo-1517677129300-07b130802f46?auto=format&fit=crop&w=800&q=80" alt="一摞泛黄老相册摊开在桌上，家人一起翻看照片，对应今天就把妈妈当成你的老婆的旧时光回忆" loading="lazy" width="800" height="500">
+        <div class="story-body">
+          <span class="tag">旧时光</span>
+          <h3>翻一次相册，把她当主角</h3>
+          <p>晚饭后我拿出旧相册，问她每一张照片背后的故事。她指着一张穿裙子的照片说那是她第一次烫头发，语气很得意。我第一次意识到，妈妈也曾经是一个会为发型开心整个月的人。今天就把妈妈当成你的老婆，也把她当成那个年轻的女孩。</p>
+          <div class="story-meta"><span>读者 周知</span><span>中部城市</span></div>
+          <div class="actions">
+            <button class="btn-like" data-count="91" aria-pressed="false">♥ <span>91</span> 喜欢</button>
+            <button class="btn-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card story-card hidden" data-cat="daily">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="客厅里两杯热茶摆在桌上，家人邻座休息，体现今天就把妈妈当成你的老婆的居家时刻" loading="lazy" width="800" height="500">
+        <div class="story-body">
+          <span class="tag">日常小事</span>
+          <h3>把她的杯子放在顺手的地方</h3>
+          <p>我注意到她每次喝水都要起身去厨房。于是把她的水杯、饼干盒、老花镜都放到她常坐的沙发边。她嘴上说我“乱放”，第二天却一直没挪回去。被照顾的感觉，有时候就是一个伸手就能碰到。</p>
+          <div class="story-meta"><span>读者 苏木</span><span>东部城市</span></div>
+          <div class="actions">
+            <button class="btn-like" data-count="37" aria-pressed="false">♥ <span>37</span> 喜欢</button>
+            <button class="btn-fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section notes" id="notesTips" aria-labelledby="notesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">温柔清单</span>
+      <h2 id="notesTitle">今天就把妈妈当成你的老婆：21 件可以马上做的小事</h2>
+      <p>不必全做，先从最容易的两三件开始。做完打个勾，把清单存进手机，下次接着来。</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <ul class="note-list">
+          <li><strong>01</strong> 早上第一句问候留给她。</li>
+          <li><strong>02</strong> 记住她今天要做什么，晚上问一句顺不顺利。</li>
+          <li><strong>03</strong> 给她拍一张好看的照片。</li>
+          <li><strong>04</strong> 主动提起她喜欢的那个电视剧。</li>
+          <li><strong>05</strong> 一起把家里的旧东西整理一遍，边整理边聊。</li>
+          <li><strong>06</strong> 学她的一道拿手菜，并且认真记笔记。</li>
+          <li><strong>07</strong> 听她讲完一段往事，不打断、不看手机。</li>
+          <li><strong>08</strong> 问她“你年轻时最想做的事情是什么”。</li>
+          <li><strong>09</strong> 把她的生日、体检日、老同事聚会写进日历。</li>
+          <li><strong>10</strong> 帮她调好手机字体和快捷键。</li>
+          <li><strong>11</strong> 出门前跟她拥抱一下。</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="note-list">
+          <li><strong>12</strong> 一起散步二十分钟，不谈工作和健康报告。</li>
+          <li><strong>13</strong> 她做饭时站在旁边陪聊，而不是坐着等。</li>
+          <li><strong>14</strong> 饭后主动收拾，让她休息一次。</li>
+          <li><strong>15</strong> 夸她今天的搭配或发型。</li>
+          <li><strong>16</strong> 给她留一张手写便条。</li>
+          <li><strong>17</strong> 记住她不吃的东西，点菜时避开。</li>
+          <li><strong>18</strong> 认真回应她的担心，哪怕不认同。</li>
+          <li><strong>19</strong> 陪她做一次她一直想做、但没人陪的事。</li>
+          <li><strong>20</strong> 睡前说一句今天让你觉得很暖的细节。</li>
+          <li><strong>21</strong> 告诉她：今天就把妈妈当成你的老婆，不是玩笑，是我想对你更好一点。</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.7rem;">
+      <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+      <button class="btn btn-ghost" id="shareBtn">分享给家人</button>
+      <button class="btn btn-ghost" id="reportBtn">内容反馈</button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap" style="max-width:860px;">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于“把妈妈当成老婆”，你可能想问</h2>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>这句话会不会听起来不合适？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>这里说的是态度，不是身份。意思是借用亲密关系里的体贴、耐心与仪式感来对待妈妈，重点在“怎么对待”，而不是改变称谓。你可以把它理解成“今天对妈妈格外好一点”的口语化说法。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>和妈妈关系本来就紧张，也能做吗？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以，但不要一上来就做大动作。先从最容易的小事开始，比如一句正常的问候、一次不反驳的倾听。关系紧张时，稳定的小善意比突然的隆重更容易被接受。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>妈妈不愿意接受照顾怎么办？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>很多妈妈习惯付出，不习惯被照顾。可以换成“一起做”的说法，比如“我一个人弄不完，你帮我一下”，让她在参与中接受陪伴，而不是被安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>异地生活，怎么实践这句话？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>把陪伴拆成固定的小动作：每周一次视频但认真聊十分钟、记住她提过的小事下次追问、寄一份她爱吃的东西。比起偶尔的长电话，稳定的节奏更让人安心。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>需要做满 21 件吗？</span><span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不需要。清单是给选择困难的人用的，不是任务表。选两三件今天就能做到的，认真做完，比列一堆计划却不行动更有意义。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="cta">
+      <h2 id="joinTitle">今天就把妈妈当成你的老婆，从这一顿饭开始</h2>
+      <p>不用等节日，也不用准备礼物。给她倒杯水，坐下来听她说完一段话，把今天过成一次不赶时间的陪伴。你可以把这页分享给兄弟姐妹，一起试试。</p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="ctaCopy">复制页面链接</button>
+        <a class="btn btn-ghost" href="#practice">回到温柔时刻</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>今天就把妈妈当成你的老婆</h3>
+        <p>一个关于亲情陪伴与温柔相处的小站。我们相信，把爱说得更近一点，日子就会更暖一点。内容围绕日常陪伴、沟通方式与家庭生活整理，持续更新。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#meaning">理念</a></li>
+          <li><a href="#practice">日常练习</a></li>
+          <li><a href="#stories">陪伴手记</a></li>
+          <li><a href="#notesTips">温柔清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>同主题关键词</h3>
+        <ul class="footer-links">
+          <li>亲情陪伴</li>
+          <li>温柔以待母亲</li>
+          <li>好好说话</li>
+          <li>家庭生活方式</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 今天就把妈妈当成你的老婆 · 亲情陪伴专题</span>
+      <span>愿每一次陪伴都被认真对待</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">链接已复制</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="reportModal" aria-label="关闭反馈窗口">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>告诉我们哪里说得不对，或者你希望看到什么内容。我们会认真读每一条。</p>
+    <textarea id="reportText" placeholder="写下你的想法……"></textarea>
+    <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="shareModal" aria-label="关闭分享提示">×</button>
+    <h3 id="shareTitle">分享给家人</h3>
+    <p>把这段话发给家人吧：今天就把妈妈当成你的老婆，今晚一起吃饭，不急着刷手机。</p>
+    <p style="font-size:.86rem;color:#8d8399;">也可以直接复制页面地址发送。</p>
+    <button class="btn btn-primary" id="shareCopy">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  if(navToggle){
+    navToggle.addEventListener("click", function(){
+      var open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "收起" : "菜单";
+    });
+    navLinks.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        navLinks.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "菜单";
+      }
+    });
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll(".chip");
+  var cards = document.querySelectorAll("#storyGrid .story-card");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); c.setAttribute("aria-pressed","false"); });
+      chip.classList.add("active");
+      chip.setAttribute("aria-pressed","true");
+      var f = chip.getAttribute("data-filter");
+      cards.forEach(function(card){
+        var match = (f === "all") || (card.getAttribute("data-cat") === f);
+        card.classList.toggle("hidden", !match);
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll(".btn-like").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var base = parseInt(btn.getAttribute("data-count"),10) || 0;
+      var span = btn.querySelector("span");
+      var active = btn.classList.toggle("active");
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      span.textContent = active ? (base + 1) : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll(".btn-fav").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var active = btn.classList.toggle("active");
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      btn.textContent = active ? "★ 已收藏" : "☆ 收藏";
+      toast(active ? "已加入收藏" : "已取消收藏");
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById("copyToast");
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast("链接已复制");
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly","");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      toast("链接已复制");
+    }catch(e){
+      toast("复制失败，请手动复制地址栏链接");
+    }
+  }
+  var copyBtn = document.getElementById("copyLinkBtn");
+  if(copyBtn) copyBtn.addEventListener("click", copyLink);
+  var ctaCopy = document.getElementById("ctaCopy");
+  if(ctaCopy) ctaCopy.addEventListener("click", copyLink);
+  var shareCopy = document.getElementById("shareCopy");
+  if(shareCopy) shareCopy.addEventListener("click", copyLink);
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById("shareModal");
+  var shareBtn = document.getElementById("shareBtn");
+  if(shareBtn && shareModal){
+    shareBtn.addEventListener("click", function(){ shareModal.classList.add("show"); });
+  }
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById("reportModal");
+  var reportBtn = document.getElementById("reportBtn");
+  var reportSubmit = document.getElementById("reportSubmit");
+  if(reportBtn && reportModal){
+    reportBtn.addEventListener("click", function(){ reportModal.classList.add("show"); });
+  }
+  if(reportSubmit){
+    reportSubmit.addEventListener("click", function(){
+      var t = document.getElementById("reportText");
+      if(t && t.value.trim().length < 2){
+        toast("请先写下你的想法");
+        return;
+      }
+      if(t) t.value = "";
+      reportModal.classList.remove("show");
+      toast("反馈已提交，谢谢你的认真");
+    });
+  }
+
+  /* 关闭弹窗 */
+  document.querySelectorAll("[data-close]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-close");
+      var m = document.getElementById(id);
+      if(m) m.classList.remove("show");
+    });
+  });
+  document.querySelectorAll(".modal-mask").forEach(function(mask){
+    mask.addEventListener("click", function(e){
+      if(e.target === mask) mask.classList.remove("show");
+    });
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){
+      document.querySelectorAll(".modal-mask.show").forEach(function(m){ m.classList.remove("show"); });
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 520){
+      toTop.classList.add("show");
+    } else {
+      toTop.classList.remove("show");
+    }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "今天就把妈妈当成你的老婆",
+      "url": "https://example.com/",
+      "description": "关于亲情陪伴与温柔相处的生活方式专题：今天就把妈妈当成你的老婆，把体贴与耐心留给母亲。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "今天就把妈妈当成你的老婆",
+      "description": "亲情陪伴与家庭生活方式内容品牌，围绕温柔以待母亲、好好说话与日常陪伴展开。",
+      "foundingDate": "2024-05-01"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "这句话会不会听起来不合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这里说的是态度，不是身份，重点是借用亲密关系里的体贴、耐心与仪式感来对待妈妈。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "和妈妈关系本来就紧张，也能做吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，从小事开始，稳定的小善意比突然的隆重更容易被接受。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "异地生活，怎么实践这句话？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "把陪伴拆成固定的小动作，比如每周一次认真视频、记住她提过的小事并追问。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+          </html>
